@@ -12,7 +12,7 @@
 - [x] 美容師が教える、髪が傷みにくいドライヤーの乾かし方（category: homecare / goal: shop） → dryer-blow-dry
 - [x] ハイライトの種類と、メリット・デメリット（category: color / goal: salon） → highlight-types
 - [ ] 湿気で広がる髪の原因と、今日からできる対策（category: homecare / goal: shop）
-- [ ] トリートメントの効果的な使い方｜つける量・時間・流し方（category: homecare / goal: shop）
+- [x] トリートメントの効果的な使い方｜つける量・時間・流し方（category: homecare / goal: shop） → treatment-howto
 - [ ] 外国人風カラーとは？ブリーチあり・なしの違い（category: color / goal: salon）
 - [ ] くせ毛の種類と見分け方｜うねり・波状・ちぢれ（category: kaizen / goal: salon）
 - [ ] 白髪が気になり始めたら｜30代・40代からのカラーの選び方（category: color / goal: salon）
